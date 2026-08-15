@@ -1,3 +1,7 @@
+# Audio assets (do not commit)
+*.wav
+*.mp3
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
